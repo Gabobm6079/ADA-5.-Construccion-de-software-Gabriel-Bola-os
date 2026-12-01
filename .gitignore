@@ -1,1 +1,18 @@
-/ADA_5/nbproject/
+# ADA 5 - Construcción de Software (`GestorInventario`)
+
+Módulo Java (`ADA_5`) refactorizado, probado y documentado para la Actividad de Aprendizaje 5 de Construcción de Software (UADY).
+
+## Cambios realizados en esta versión
+
+* **Corrección de defectos de lógica en `GestorInventario`:**
+  * `hayStockSuficiente`: cambio de `>` a `>=` para considerar válido cuando el stock actual es igual a la cantidad solicitada.
+  * `calcularPrecioFinal`: validación para lanzar `IllegalArgumentException` cuando el porcentaje de descuento está fuera de `[0, 100]` o el precio base es negativo.
+  * `generarCodigoLote`: validación para lanzar `IllegalArgumentException` cuando el número de lote es menor o igual a `0`.
+* **Pruebas unitarias con JUnit 5 (`GestorInventarioTest`):**
+  * Cobertura de casos normales, valores límite (descuento 0% y 100%, stock igual a cantidad solicitada, categorías nulas o en blanco, números de lote inválidos) y excepciones esperadas bajo el patrón AAA.
+* **Documentación Javadoc y `README.md`:**
+  * Documentación de clase y métodos públicos con `@author`, `@version`, `@param`, `@return` y `@throws`, generando el sitio HTML en `docs/`.
+
+## Documentación Javadoc
+
+Consulta la documentación generada en [`docs/index.html`](docs/index.html).
